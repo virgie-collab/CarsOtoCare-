@@ -102,6 +102,24 @@ img, canvas, svg { max-width: 100%; height: auto; }
 }
 .brand-sub { color: var(--muted); font-size: .88rem; }
 
+/* Penyesuaian untuk logo gambar (WebP) */
+.brand-logo.logo-image {
+  background: transparent;
+  box-shadow: none;
+  overflow: visible; /* Memastikan gambar tidak terpotong */
+}
+
+.brand-logo.logo-image::after {
+  display: none; /* Menghilangkan efek kilau (shine) bawaan icon */
+}
+
+.brand-logo.logo-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Memastikan gambar tidak gepeng */
+  border-radius: inherit; /* Mengikuti lengkungan sudut jika ada */
+}
+
 /* =========================================================
    AUTH
    ========================================================= */
