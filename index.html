@@ -1,16 +1,19 @@
 <!DOCTYPE html>
 <html lang="id" data-bs-theme="dark">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#0c0c0f">
   <title>CarsotoCare — Manajemen Car Wash &amp; Perawatan Kendaraan</title>
-  <meta name="description" content="Aplikasi manajemen usaha car wash dan perawatan kendaraan: pesanan, inventori, pelanggan, laporan, PDF, dan QR.">
+  <meta name="description"
+    content="Aplikasi manajemen usaha car wash dan perawatan kendaraan: pesanan, inventori, pelanggan, laporan, PDF, dan QR.">
 
   <!-- Google Fonts: Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
 
   <!-- App CSS -->
   <link href="css/style.css" rel="stylesheet">
@@ -19,7 +22,9 @@
 
   <style>
     /* Naikkan base font: 16px → 18px */
-    html { font-size: 18px !important; }
+    html {
+      font-size: 18px !important;
+    }
 
     body {
       font-size: 1.05rem !important;
@@ -27,27 +32,75 @@
     }
 
     /* Topbar / header halaman */
-    .topbar-title        { font-size: 1.7rem !important; }
-    .topbar-sub          { font-size: 1.05rem !important; }
-    #userName            { font-size: 1.1rem !important; }
-    #userEmail           { font-size: .95rem !important; }
-    .avatar              { font-size: 1.25rem !important; width: 48px !important; height: 48px !important; }
+    .topbar-title {
+      font-size: 1.7rem !important;
+    }
+
+    .topbar-sub {
+      font-size: 1.05rem !important;
+    }
+
+    #userName {
+      font-size: 1.1rem !important;
+    }
+
+    #userEmail {
+      font-size: .95rem !important;
+    }
+
+    .avatar {
+      font-size: 1.25rem !important;
+      width: 48px !important;
+      height: 48px !important;
+    }
 
     /* Sidebar */
-    .sidebar-title       { font-size: 1.4rem !important; }
-    .nav-link            { font-size: 1.1rem !important; padding: .9rem 1rem !important; }
-    .nav-link i          { font-size: 1.35rem !important; width: 26px !important; }
+    .sidebar-title {
+      font-size: 1.4rem !important;
+    }
+
+    .nav-link {
+      font-size: 1.1rem !important;
+      padding: .9rem 1rem !important;
+    }
+
+    .nav-link i {
+      font-size: 1.35rem !important;
+      width: 26px !important;
+    }
 
     /* Brand */
-    .brand-title         { font-size: 2rem !important; }
-    .brand-sub           { font-size: 1.05rem !important; }
-    .auth-heading        { font-size: 1.5rem !important; }
+    .brand-title {
+      font-size: 2rem !important;
+    }
+
+    .brand-sub {
+      font-size: 1.05rem !important;
+    }
+
+    .auth-heading {
+      font-size: 1.5rem !important;
+    }
 
     /* Cards */
-    .card-header h6      { font-size: 1.15rem !important; }
-    .stat-card .value    { font-size: 2.2rem !important; }
-    .stat-card .label    { font-size: 1rem !important; letter-spacing: .5px !important; }
-    .stat-card .icon     { width: 56px !important; height: 56px !important; font-size: 1.6rem !important; }
+    .card-header h6 {
+      font-size: 1.15rem !important;
+    }
+
+    .stat-card .value {
+      font-size: 2.2rem !important;
+    }
+
+    .stat-card .label {
+      font-size: 1rem !important;
+      letter-spacing: .5px !important;
+    }
+
+    .stat-card .icon {
+      width: 56px !important;
+      height: 56px !important;
+      font-size: 1.6rem !important;
+    }
 
     /* TABEL — bagian paling penting */
     .table th {
@@ -55,69 +108,157 @@
       padding: 1.25rem 1.25rem !important;
       letter-spacing: .07em !important;
     }
+
     .table td {
       font-size: 1.05rem !important;
       padding: 1.3rem 1.25rem !important;
     }
+
     .table td .small,
-    .table td small      { font-size: .9rem !important; }
+    .table td small {
+      font-size: .9rem !important;
+    }
 
     /* Buttons */
-    .btn                 { font-size: 1.05rem !important; padding: .6rem 1.2rem !important; }
-    .btn-sm              { font-size: .95rem !important; padding: .5rem .95rem !important; }
-    .action-btn          { font-size: 1.1rem !important; min-width: 42px !important; height: 42px !important; }
+    .btn {
+      font-size: 1.05rem !important;
+      padding: .6rem 1.2rem !important;
+    }
+
+    .btn-sm {
+      font-size: .95rem !important;
+      padding: .5rem .95rem !important;
+    }
+
+    .action-btn {
+      font-size: 1.1rem !important;
+      min-width: 42px !important;
+      height: 42px !important;
+    }
 
     /* Forms */
     .form-control,
-    .form-select         { font-size: 1.05rem !important; padding: .7rem 1rem !important; }
+    .form-select {
+      font-size: 1.05rem !important;
+      padding: .7rem 1rem !important;
+    }
+
     .form-control-sm,
-    .form-select-sm      { font-size: 1rem !important; padding: .6rem .9rem !important; }
-    .form-label          { font-size: 1rem !important; font-weight: 600 !important; }
-    .form-text           { font-size: .9rem !important; }
-    .input-group-text    { font-size: 1.05rem !important; }
+    .form-select-sm {
+      font-size: 1rem !important;
+      padding: .6rem .9rem !important;
+    }
+
+    .form-label {
+      font-size: 1rem !important;
+      font-weight: 600 !important;
+    }
+
+    .form-text {
+      font-size: .9rem !important;
+    }
+
+    .input-group-text {
+      font-size: 1.05rem !important;
+    }
 
     /* Badges */
-    .status-badge        { font-size: .88rem !important; padding: .5rem .95rem !important; }
-    .badge               { font-size: .9rem !important; padding: .5rem .8rem !important; }
+    .status-badge {
+      font-size: .88rem !important;
+      padding: .5rem .95rem !important;
+    }
+
+    .badge {
+      font-size: .9rem !important;
+      padding: .5rem .8rem !important;
+    }
 
     /* Order status tabs */
-    .order-status-tab    { font-size: 1rem !important; padding: .6rem 1.15rem !important; }
-    .order-status-tab .tab-count { font-size: .88rem !important; }
+    .order-status-tab {
+      font-size: 1rem !important;
+      padding: .6rem 1.15rem !important;
+    }
+
+    .order-status-tab .tab-count {
+      font-size: .88rem !important;
+    }
 
     /* List group */
-    .list-group-flush > .list-group-item { font-size: 1.05rem !important; }
+    .list-group-flush>.list-group-item {
+      font-size: 1.05rem !important;
+    }
 
     /* Modal */
-    .modal-title         { font-size: 1.3rem !important; }
-    .modal-body          { font-size: 1.05rem !important; }
+    .modal-title {
+      font-size: 1.3rem !important;
+    }
+
+    .modal-body {
+      font-size: 1.05rem !important;
+    }
 
     /* Receipt */
-    #receiptBody         { font-size: 1rem !important; }
-    #receiptBody .small  { font-size: .9rem !important; }
+    #receiptBody {
+      font-size: 1rem !important;
+    }
+
+    #receiptBody .small {
+      font-size: .9rem !important;
+    }
 
     /* Alert */
-    .alert               { font-size: 1.05rem !important; padding: .95rem 1.2rem !important; }
+    .alert {
+      font-size: 1.05rem !important;
+      padding: .95rem 1.2rem !important;
+    }
 
     /* Empty state */
-    #ordersEmpty, #itemsEmpty, #servicesEmpty, #customersEmpty {
+    #ordersEmpty,
+    #itemsEmpty,
+    #servicesEmpty,
+    #customersEmpty {
       font-size: 1.2rem !important;
     }
 
     /* Mobile: sedikit dikecilkan agar tidak overflow */
     @media (max-width: 767.98px) {
-      html { font-size: 16.5px !important; }
-      .topbar-title    { font-size: 1.4rem !important; }
-      .table td        { font-size: 1rem !important; }
-      .stat-card .value { font-size: 1.8rem !important; }
-      .nav-link        { font-size: 1.05rem !important; }
+      html {
+        font-size: 16.5px !important;
+      }
+
+      .topbar-title {
+        font-size: 1.4rem !important;
+      }
+
+      .table td {
+        font-size: 1rem !important;
+      }
+
+      .stat-card .value {
+        font-size: 1.8rem !important;
+      }
+
+      .nav-link {
+        font-size: 1.05rem !important;
+      }
     }
+
     @media (max-width: 420px) {
-      html { font-size: 16px !important; }
-      .stat-card .value { font-size: 1.5rem !important; }
-      .topbar-title    { font-size: 1.2rem !important; }
+      html {
+        font-size: 16px !important;
+      }
+
+      .stat-card .value {
+        font-size: 1.5rem !important;
+      }
+
+      .topbar-title {
+        font-size: 1.2rem !important;
+      }
     }
   </style>
 </head>
+
 <body>
 
   <!-- ===================== LAYAR AUTENTIKASI ===================== -->
@@ -135,15 +276,18 @@
           <label class="form-label" for="loginUsername">Username</label>
           <div class="input-group">
             <span class="input-group-text"><i class="bi bi-person"></i></span>
-            <input type="text" class="form-control" id="loginUsername" placeholder="admin" autocomplete="username" required>
+            <input type="text" class="form-control" id="loginUsername" placeholder="admin" autocomplete="username"
+              required>
           </div>
         </div>
         <div class="mb-3">
           <label class="form-label" for="loginPassword">Kata Sandi</label>
           <div class="input-group">
             <span class="input-group-text"><i class="bi bi-lock"></i></span>
-            <input type="password" class="form-control" id="loginPassword" placeholder="••••••••" autocomplete="current-password" required>
-            <button class="btn btn-outline-secondary" type="button" data-toggle-pass="loginPassword"><i class="bi bi-eye"></i></button>
+            <input type="password" class="form-control" id="loginPassword" placeholder="••••••••"
+              autocomplete="current-password" required>
+            <button class="btn btn-outline-secondary" type="button" data-toggle-pass="loginPassword"><i
+                class="bi bi-eye"></i></button>
           </div>
         </div>
         <button type="submit" class="btn btn-primary w-100">Masuk</button>
@@ -162,15 +306,19 @@
     <!-- Sidebar -->
     <aside class="sidebar" id="sidebar">
       <div class="sidebar-brand">
-        <div class="brand-logo small logo-image"><img src="https://carsotocare.com/icon.webp" alt="Logo"></div>
+        <div class="brand-logo small logo-image">
+          <img src="icon.webp" alt="Logo">
+        </div>
         <span class="sidebar-title">Carsoto<span>Care</span></span>
         <button class="btn btn-sm sidebar-close d-lg-none" id="sidebarClose" aria-label="Tutup menu">
           <i class="bi bi-x-lg"></i>
         </button>
       </div>
       <nav class="sidebar-nav">
-        <button class="nav-link active" data-page="dashboard"><i class="bi bi-speedometer2"></i><span> Dashboard</span></button>
-        <button class="nav-link" data-page="orders"><i class="bi bi-receipt"></i><span> Pesanan</span><span class="nav-dot d-none" id="ordersNavDot"></span></button>
+        <button class="nav-link active" data-page="dashboard"><i class="bi bi-speedometer2"></i><span>
+            Dashboard</span></button>
+        <button class="nav-link" data-page="orders"><i class="bi bi-receipt"></i><span> Pesanan</span><span
+            class="nav-dot d-none" id="ordersNavDot"></span></button>
         <button class="nav-link" data-page="customers"><i class="bi bi-people"></i><span> Pelanggan</span></button>
         <button class="nav-link" data-page="items"><i class="bi bi-box-seam"></i><span> Barang</span></button>
         <button class="nav-link" data-page="services"><i class="bi bi-tools"></i><span> Layanan</span></button>
@@ -184,7 +332,8 @@
     <!-- Main -->
     <main class="content">
       <header class="topbar">
-        <button class="btn btn-light d-lg-none" id="sidebarToggle" aria-label="Buka menu"><i class="bi bi-list"></i></button>
+        <button class="btn btn-light d-lg-none" id="sidebarToggle" aria-label="Buka menu"><i
+            class="bi bi-list"></i></button>
         <div class="topbar-heading">
           <h2 class="topbar-title" id="pageTitle">Dashboard</h2>
           <p class="topbar-sub" id="pageSubtitle">Ringkasan aktivitas usaha Anda</p>
@@ -214,7 +363,9 @@
             </div>
             <div class="col-lg-5">
               <div class="card h-100">
-                <div class="card-header"><h6 class="mb-0">Stok Menipis</h6></div>
+                <div class="card-header">
+                  <h6 class="mb-0">Stok Menipis</h6>
+                </div>
                 <div class="card-body" id="lowStock"></div>
               </div>
             </div>
@@ -226,8 +377,10 @@
           <div class="card">
             <div class="card-header d-flex flex-column gap-3">
               <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center">
-                <input type="search" id="orderSearch" class="form-control form-control-sm" style="max-width:240px" placeholder="Cari nama / plat / kode...">
-                <button class="btn btn-primary btn-sm" id="btnAddOrder"><i class="bi bi-plus-lg"></i> Pesanan Baru</button>
+                <input type="search" id="orderSearch" class="form-control form-control-sm" style="max-width:240px"
+                  placeholder="Cari nama / plat / kode...">
+                <button class="btn btn-primary btn-sm" id="btnAddOrder"><i class="bi bi-plus-lg"></i> Pesanan
+                  Baru</button>
               </div>
               <div class="order-status-tabs" id="orderStatusTabs"></div>
               <div id="orderAlert" class="alert alert-warning d-none py-2 mb-0">
@@ -264,8 +417,10 @@
         <section id="page-customers" class="page d-none">
           <div class="card">
             <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center">
-              <input type="search" id="customerSearch" class="form-control form-control-sm" style="max-width:220px" placeholder="Cari nama / HP / plat...">
-              <button class="btn btn-primary btn-sm" id="btnAddCustomer"><i class="bi bi-person-plus"></i> Tambah Pelanggan</button>
+              <input type="search" id="customerSearch" class="form-control form-control-sm" style="max-width:220px"
+                placeholder="Cari nama / HP / plat...">
+              <button class="btn btn-primary btn-sm" id="btnAddCustomer"><i class="bi bi-person-plus"></i> Tambah
+                Pelanggan</button>
             </div>
             <div class="card-body p-0">
               <div class="table-responsive">
@@ -273,7 +428,7 @@
                   <thead class="table-light">
                     <tr>
                       <th>Nama</th>
-                      <th>No. HP</th> 
+                      <th>No. HP</th>
                       <th>Email</th>
                       <th>Plat</th>
                       <th>Kendaraan</th>
@@ -295,8 +450,10 @@
         <section id="page-items" class="page d-none">
           <div class="card">
             <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center">
-              <input type="search" id="itemSearch" class="form-control form-control-sm" style="max-width:220px" placeholder="Cari barang...">
-              <button class="btn btn-primary btn-sm" id="btnAddItem"><i class="bi bi-plus-lg"></i> Tambah Barang</button>
+              <input type="search" id="itemSearch" class="form-control form-control-sm" style="max-width:220px"
+                placeholder="Cari barang...">
+              <button class="btn btn-primary btn-sm" id="btnAddItem"><i class="bi bi-plus-lg"></i> Tambah
+                Barang</button>
             </div>
             <div class="card-body p-0">
               <div class="table-responsive">
@@ -326,8 +483,10 @@
         <section id="page-services" class="page d-none">
           <div class="card">
             <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center">
-              <input type="search" id="serviceSearch" class="form-control form-control-sm" style="max-width:220px" placeholder="Cari layanan...">
-              <button class="btn btn-primary btn-sm" id="btnAddService"><i class="bi bi-plus-lg"></i> Tambah Layanan</button>
+              <input type="search" id="serviceSearch" class="form-control form-control-sm" style="max-width:220px"
+                placeholder="Cari layanan...">
+              <button class="btn btn-primary btn-sm" id="btnAddService"><i class="bi bi-plus-lg"></i> Tambah
+                Layanan</button>
             </div>
             <div class="card-body p-0">
               <div class="table-responsive">
@@ -363,17 +522,27 @@
               </div>
               <button class="btn btn-primary btn-sm" id="btnApplyReport"><i class="bi bi-funnel"></i> Terapkan</button>
               <button class="btn btn-outline-secondary btn-sm" id="btnResetReport">Reset</button>
-              <button class="btn btn-success btn-sm ms-auto" id="btnExportPDF"><i class="bi bi-file-earmark-pdf"></i> Export PDF</button>
+              <button class="btn btn-success btn-sm ms-auto" id="btnExportPDF"><i class="bi bi-file-earmark-pdf"></i>
+                Export PDF</button>
             </div>
           </div>
           <div class="row g-3 mb-3" id="reportSummary"></div>
           <div class="card">
-            <div class="card-header"><h6 class="mb-0">Rincian Pesanan</h6></div>
+            <div class="card-header">
+              <h6 class="mb-0">Rincian Pesanan</h6>
+            </div>
             <div class="card-body p-0">
               <div class="table-responsive">
                 <table class="table table-sm align-middle mb-0 table-stack">
                   <thead class="table-light">
-                    <tr><th>Kode</th><th>Pelanggan</th><th>Layanan</th><th>Status</th><th>Tanggal</th><th class="text-end">Harga</th></tr>
+                    <tr>
+                      <th>Kode</th>
+                      <th>Pelanggan</th>
+                      <th>Layanan</th>
+                      <th>Status</th>
+                      <th>Tanggal</th>
+                      <th class="text-end">Harga</th>
+                    </tr>
                   </thead>
                   <tbody id="reportTableBody"></tbody>
                 </table>
@@ -435,7 +604,8 @@
               <div class="col-12">
                 <label class="form-label">Barang yang Digunakan</label>
                 <div id="orderItemsList" class="order-items-list"></div>
-                <button type="button" class="btn btn-sm btn-outline-gold" id="btnAddOrderItem"><i class="bi bi-plus-lg"></i> Tambah Barang</button>
+                <button type="button" class="btn btn-sm btn-outline-gold" id="btnAddOrderItem"><i
+                    class="bi bi-plus-lg"></i> Tambah Barang</button>
                 <div class="form-text mt-1">Stok barang akan berkurang otomatis saat pesanan disimpan.</div>
               </div>
               <div class="col-12">
@@ -510,7 +680,8 @@
               </div>
               <div class="col-12">
                 <label class="form-label">Catatan</label>
-                <textarea class="form-control" id="customerNotes" rows="2" placeholder="Catatan tambahan (opsional)"></textarea>
+                <textarea class="form-control" id="customerNotes" rows="2"
+                  placeholder="Catatan tambahan (opsional)"></textarea>
               </div>
             </div>
           </div>
@@ -541,7 +712,8 @@
               </div>
               <div class="col-md-6">
                 <label class="form-label">Kategori</label>
-                <input type="text" class="form-control" id="itemCategory" list="itemCategoryList" placeholder="Ketik atau pilih..." autocomplete="off">
+                <input type="text" class="form-control" id="itemCategory" list="itemCategoryList"
+                  placeholder="Ketik atau pilih..." autocomplete="off">
                 <datalist id="itemCategoryList">
                   <option>Shampoo</option>
                   <option>Peralatan</option>
@@ -614,7 +786,9 @@
         </div>
         <div class="modal-body text-center">
           <div class="receipt">
-            <div class="brand-logo small logo-image mx-auto"><img src="https://carsotocare.com/icon.webp" alt="Logo"></div>
+            <div class="brand-logo small logo-image mx-auto">
+              <img src="icon.webp" alt="Logo">
+            </div>
             <h6 class="mb-0 mt-2">CarsotoCare</h6>
             <div class="text-muted small mb-3">Struk Digital Pesanan</div>
             <div id="receiptBody" class="text-start small"></div>
@@ -624,7 +798,8 @@
           </div>
         </div>
         <div class="modal-footer">
-          <button class="btn btn-outline-secondary btn-sm" id="btnPrintReceipt"><i class="bi bi-printer"></i> Cetak</button>
+          <button class="btn btn-outline-secondary btn-sm" id="btnPrintReceipt"><i class="bi bi-printer"></i>
+            Cetak</button>
           <button class="btn btn-primary btn-sm" data-bs-dismiss="modal">Tutup</button>
         </div>
       </div>
@@ -665,4 +840,5 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <script src="js/app.js"></script>
 </body>
+
 </html>
